@@ -435,6 +435,22 @@ body {
 /*RESPONSIVE BREAKPOINTS*/
 /* Tablet Breakpoint */
 @media (max-width: 992px) {
+    .footer-content {
+        flex-direction: column; 
+    }
+    
+    .footer-col {
+        flex: none; 
+        width: 100%;
+        margin-bottom: var(--spacing-md); 
+        text-align: center; 
+    }
+    
+    .contact-details, .social-icons {
+        justify-content: center;
+        display: flex;
+        flex-wrap: wrap; 
+    }
     .features-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: var(--spacing-sm);
@@ -443,23 +459,49 @@ body {
 
 /* Mobile Breakpoint */
 @media (max-width: 576px) {
+    :root {
+        --spacing-lg: 60px; 
+        --spacing-md: 25px; 
+    }
+    .hero-section h1 {
+        font-size: 2.2em; 
+        line-height: 1.2;
+    }
+    
+    .hero-section .subheadline {
+        font-size: 1.1em;
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .cta-button {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+    
     .features-grid {
         grid-template-columns: 1fr;
         gap: var(--spacing-sm);
+    }
+    .final-cta-section h2 {
+        font-size: 2em;
+    }
+    .final-cta-section .cta-button.large-cta {
+        padding: 15px 30px;
+        font-size: 1.1em;
     }
 }
 
 /*Breakpoint for 860px max*/
 @media (max-width: 860px) {
-.info-block, .reverse-layout {
-    flex-direction: column;
-    text-align: center;
-}
-    
-.info-visual {
-    order: -1; 
-    margin-bottom: var(--spacing-md);
-    max-height: none;
+    .info-block, .reverse-layout {
+        flex-direction: column;
+        text-align: center;
+    }
+        
+    .info-visual {
+        order: -1; 
+        margin-bottom: var(--spacing-md);
+        max-height: none;
     }
 }
 
@@ -475,17 +517,21 @@ body {
 }
 
 @media (max-width: 800px) {
+    .logo-img { 
+        height: 40px; 
+    }
+    .main-nav {
+        padding: 5px 0;
+        justify-content: space-around;
+    }
+    .nav-links {
+        display: none;
+    }
     .hero-section h1 {
         font-size: 3em;
     }
     .hero-section .subheadline {
         font-size: 1.4em;
-    }
-    .nav-links {
-        display: none;
-    }
-    .main-nav {
-        justify-content: space-around;
     }
 }
 
